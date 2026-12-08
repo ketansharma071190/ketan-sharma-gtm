@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>For Sunil Mathur, HDFC Bank</title>
+<style>
+:root{--ink:#0f1a2b;--mute:#566174;--rule:#e2e6ec;--card:#f4f6f9;--acc:#0b6e6e;--acc2:#e6f2f1;--warn:#9a5b00}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+.strip{background:var(--card);color:var(--mute);font-size:12.5px;line-height:1.4;padding:8px 18px;border-bottom:1px solid var(--rule)}
+.wrap{max-width:560px;margin:0 auto;padding:22px 18px 40px}
+.for{font-size:13.5px;color:var(--mute);margin:0 0 6px}
+.for b{color:var(--ink)}
+h1{font-size:27px;line-height:1.15;margin:0 0 16px;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:17px;margin:26px 0 8px}
+p{margin:0 0 10px}
+.facts{border-top:2px solid var(--ink)}
+.fact{padding:11px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.fact small{display:block;color:var(--mute);font-size:12px;margin-top:3px}
+.clock{display:flex;align-items:baseline;gap:10px;background:var(--acc2);border-radius:12px;padding:12px 14px;margin:14px 0 0}
+.clock b{font-size:30px;line-height:1;color:var(--acc);font-variant-numeric:tabular-nums}
+.clock span{font-size:14px;line-height:1.35}
+.tabs{display:flex;gap:6px;margin:6px 0 0;flex-wrap:wrap}
+.tabs button{font:inherit;font-size:13.5px;font-weight:600;padding:9px 12px;min-height:44px;border-radius:10px;border:1px solid var(--rule);background:#fff;color:var(--ink);cursor:pointer;flex:1 1 150px;text-align:left}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tabs button:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.rec{background:var(--card);border-radius:12px;padding:12px 14px;margin-top:8px}
+.rec .row{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:8px;padding:5px 0;border-bottom:1px dashed var(--rule);font-size:14.5px}
+.rec .row:last-of-type{border-bottom:0}
+.rec .k{color:var(--mute)}
+.rec .v{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13.5px;overflow-wrap:anywhere}
+.rec .note{font-size:13px;color:var(--mute);margin:8px 0 0}
+.sample{font-size:12px;color:var(--warn);margin:6px 0 0}
+ul.ch{list-style:none;padding:0;margin:0}
+ul.ch li{padding:9px 0 9px 26px;border-bottom:1px solid var(--rule);position:relative;font-size:15px}
+ul.ch li::before{content:"";position:absolute;left:4px;top:16px;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.btn{display:block;text-decoration:none;text-align:center;font-weight:700;font-size:16px;padding:14px 16px;border-radius:12px;margin:10px 0 0;min-height:48px}
+.b1{background:var(--acc);color:#fff}
+.b2{background:#fff;color:var(--acc);border:2px solid var(--acc)}
+.fine{font-size:13px;color:var(--mute);margin-top:10px}
+.foot{margin-top:28px;padding-top:12px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--mute)}
+.foot a{color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="strip">Sample built for Skyflow's ETBFSI Converge team by Ketan Sharma, from public sources. Not an official Skyflow page.</div>
+<main class="wrap">
+<p class="for">For <b>Sunil Mathur</b>, Head, Analytics and Digital Sales, HDFC Bank. ETBFSI Converge, Mumbai.</p>
+<h1>Neev gives every team a model. Here is how customer data stays out of the prompt.</h1>
+
+<div class="facts">
+ <div class="fact">In July HDFC Bank unveiled Neev, its in-house GenAI platform: model access, governance and deployment for teams across customer service, lending, wealth and operations.<small>Business Today, 11 Jul 2026</small></div>
+ <div class="fact">RBI's draft data governance guidance wants one source of truth for each data element, with every system and model derived from it, and lists tokenisation among the controls.<small>RBI draft guidance, July 2026, paras 43 and 39</small></div>
+</div>
+<div class="clock"><b id="days">156</b><span>days until DPDP's main duties begin on 13 May 2027: consent, erasure on request, 72-hour breach reporting, penalties up to Rs 250 crore.</span></div>
+
+<h2>One customer, three views</h2>
+<div class="tabs" role="tablist" aria-label="Views of one customer record">
+ <button role="tab" id="t1" aria-selected="true" aria-controls="p">What Neev's model sees</button>
+ <button role="tab" id="t2" aria-selected="false" aria-controls="p">What a relationship manager sees</button>
+ <button role="tab" id="t3" aria-selected="false" aria-controls="p">What the vault holds, in India</button>
+</div>
+<div class="rec" id="p" role="tabpanel" aria-live="polite"></div>
+<p class="sample">Sample record, not a real customer.</p>
+
+<h2>What changes for HDFC Bank</h2>
+<ul class="ch">
+ <li>Teams build on Neev with tokens, so customer PII stays out of prompts, logs and vector stores.</li>
+ <li>One policy decides, field by field, who sees what: a model, an RM, a partner.</li>
+ <li>When an auditor asks what the AI saw, the answer is a log, not a hunt.</li>
+</ul>
+
+<h2>Your next step</h2>
+<a class="btn b1" href="mailto:Anshu.Sharma@skyflow.com?subject=HDFC%20Bank%3A%20the%20private%20brief%20on%20Neev%20and%20customer%20data&amp;body=Hello%20Skyflow%20team%2C%0D%0A%0D%0APlease%20send%20me%20the%20two-page%20brief%20for%20HDFC%20Bank%3A%20where%20customer%20data%20meets%20Neev%2C%20and%20what%20DPDP%20and%20RBI%27s%20draft%20guidance%20ask%20of%20it.%0D%0A%0D%0AThanks%2C%0D%0A">Send me the HDFC Bank brief</a>
+<a class="btn b2" href="mailto:Anshu.Sharma@skyflow.com?subject=Converge%3A%2015%20minutes%20with%20Skyflow&amp;body=Hello%20Skyflow%20team%2C%0D%0A%0D%0AI%27m%20at%20ETBFSI%20Converge.%20Happy%20to%20take%2015%20minutes%20on%20Neev%20and%20customer%20data.%0D%0A%0D%0AA%20time%20that%20works%3A%0D%0A">15 minutes with Skyflow at Converge</a>
+<p class="fine">Each button opens an email from you to Skyflow. You decide whether to send it.</p>
+
+<div class="foot">This page has no form, no cookies and no tracking code. It stores nothing about you.<br>Sources: <a href="https://www.businesstoday.in/technology/artificial-intelligence/story/hdfc-bank-bets-big-on-ai-with-in-house-genai-platform-neev-plans-to-transform-customer-service-lending-and-operations-542375-2026-07-11">Business Today</a>; RBI draft data governance guidance (July 2026); Digital Personal Data Protection Rules, 2025.</div>
+</main>
+<script>
+{
+const V={
+ t1:[["Name","tok_9f2c71a4"],["Mobile","tok_51ae0d93"],["PAN","tok_c7b3e2f0"],["Account","tok_08d4fa6b"],["Prompt","Summarise last quarter's spend for tok_9f2c71a4"]],
+ t2:[["Name","Priya D."],["Mobile","+91 9XXXX XX001"],["PAN","AAAPZ****C"],["Account","ending 0001"]],
+ t3:[["Name","Priya Deshmukh"],["Mobile","+91 90000 00001"],["PAN","AAAPZ1234C"],["Account","5010 0000 0001"]]};
+const N={t1:"The model works on tokens. It never holds the real values.",t2:"Masked by policy for this role. Restored only where the policy allows.",t3:"The real values live in one vault, with its data centre and DR in India."};
+const p=document.getElementById('p');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const show=id=>{
+ for(const b of document.querySelectorAll('.tabs button'))b.setAttribute('aria-selected',b.id===id?'true':'false');
+ p.innerHTML=V[id].map(([k,v])=>'<div class="row"><span class="k">'+esc(k)+'</span><span class="v">'+esc(v)+'</span></div>').join('')+'<p class="note">'+esc(N[id])+'</p>';
+};
+for(const b of document.querySelectorAll('.tabs button'))b.addEventListener('click',()=>show(b.id));
+show('t1');
+const t=new Date(),a=new Date(t.getFullYear(),t.getMonth(),t.getDate()),d=new Date(2027,4,13);
+const n=Math.round((d-a)/864e5);
+if(n>0)document.getElementById('days').textContent=n;
+}
+</script>
+</body>
+</html>
