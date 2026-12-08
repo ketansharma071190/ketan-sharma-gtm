@@ -14,7 +14,7 @@ body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 -apple-system,Blin
 .for{font-size:13.5px;color:var(--mute);margin:0 0 6px}
 .for b{color:var(--ink)}
 h1{font-size:27px;line-height:1.15;margin:0 0 16px;letter-spacing:-.01em;text-wrap:balance}
-h2{font-size:17px;margin:26px 0 8px}
+h2{font-size:17px;margin:26px 0 8px}.land{font-size:16px;line-height:1.5;margin:0 0 4px;font-weight:600}
 p{margin:0 0 10px}
 .facts{border-top:2px solid var(--ink)}
 .fact{padding:11px 0;border-bottom:1px solid var(--rule);font-size:15px}
@@ -45,7 +45,7 @@ ul.ch li::before{content:"";position:absolute;left:4px;top:16px;width:10px;heigh
 </style>
 </head>
 <body>
-<div class="strip">Sample built for Skyflow's ETBFSI Converge team by Ketan Sharma, from public sources. Not an official Skyflow page.</div>
+<div class="strip">Sample built for Skyflow's ETBFSI Converge team by Ketan Sharma, from public sources.</div>
 <main class="wrap">
 <p class="for">For <b>Sunil Mathur</b>, Head, Analytics and Digital Sales, HDFC Bank. ETBFSI Converge, Mumbai.</p>
 <h1>Neev gives every team a model. Here is how customer data stays out of the prompt.</h1>
@@ -63,13 +63,16 @@ ul.ch li::before{content:"";position:absolute;left:4px;top:16px;width:10px;heigh
  <button role="tab" id="t3" aria-selected="false" aria-controls="p">What the vault holds, in India</button>
 </div>
 <div class="rec" id="p" role="tabpanel" aria-live="polite"></div>
-<p class="sample">Sample record, not a real customer.</p>
+<p class="sample">Sample record.</p>
 
-<h2>What changes for HDFC Bank</h2>
+<h2>Where this gets HDFC Bank</h2>
+<p class="land">Every team on Neev ships AI at full speed, and the bank can show RBI exactly what each model saw, field by field.</p>
+<h2>How digital sales gets there first</h2>
 <ul class="ch">
- <li>Teams build on Neev with tokens, so customer PII stays out of prompts, logs and vector stores.</li>
+ <li>Start with one Neev use case you own, such as an RM copilot for cross-sell.</li>
+ <li>The customer fields it touches go into the vault, so the model works on tokens from day one and PII stays in the vault, out of prompts, logs and vector stores.</li>
  <li>One policy decides, field by field, who sees what: a model, an RM, a partner.</li>
- <li>When an auditor asks what the AI saw, the answer is a log, not a hunt.</li>
+ <li>Take the field-level log to your next risk review, then roll the same policy to the next team on Neev.</li>
 </ul>
 
 <h2>Your next step</h2>
@@ -77,7 +80,7 @@ ul.ch li::before{content:"";position:absolute;left:4px;top:16px;width:10px;heigh
 <a class="btn b2" href="mailto:Anshu.Sharma@skyflow.com?subject=Converge%3A%2015%20minutes%20with%20Skyflow&amp;body=Hello%20Skyflow%20team%2C%0D%0A%0D%0AI%27m%20at%20ETBFSI%20Converge.%20Happy%20to%20take%2015%20minutes%20on%20Neev%20and%20customer%20data.%0D%0A%0D%0AA%20time%20that%20works%3A%0D%0A">15 minutes with Skyflow at Converge</a>
 <p class="fine">Each button opens an email from you to Skyflow. You decide whether to send it.</p>
 
-<div class="foot">This page has no form, no cookies and no tracking code. It stores nothing about you.<br>Sources: <a href="https://www.businesstoday.in/technology/artificial-intelligence/story/hdfc-bank-bets-big-on-ai-with-in-house-genai-platform-neev-plans-to-transform-customer-service-lending-and-operations-542375-2026-07-11">Business Today</a>; RBI draft data governance guidance (July 2026); Digital Personal Data Protection Rules, 2025.</div>
+<div class="foot">Sources: <a href="https://www.businesstoday.in/technology/artificial-intelligence/story/hdfc-bank-bets-big-on-ai-with-in-house-genai-platform-neev-plans-to-transform-customer-service-lending-and-operations-542375-2026-07-11">Business Today</a>; RBI draft data governance guidance (July 2026); Digital Personal Data Protection Rules, 2025.</div>
 </main>
 <script>
 {
@@ -85,7 +88,7 @@ const V={
  t1:[["Name","tok_9f2c71a4"],["Mobile","tok_51ae0d93"],["PAN","tok_c7b3e2f0"],["Account","tok_08d4fa6b"],["Prompt","Summarise last quarter's spend for tok_9f2c71a4"]],
  t2:[["Name","Priya D."],["Mobile","+91 9XXXX XX001"],["PAN","AAAPZ****C"],["Account","ending 0001"]],
  t3:[["Name","Priya Deshmukh"],["Mobile","+91 90000 00001"],["PAN","AAAPZ1234C"],["Account","5010 0000 0001"]]};
-const N={t1:"The model works on tokens. It never holds the real values.",t2:"Masked by policy for this role. Restored only where the policy allows.",t3:"The real values live in one vault, with its data centre and DR in India."};
+const N={t1:"The model works on tokens. The real values stay in the vault.",t2:"Masked by policy for this role. Restored only where the policy allows.",t3:"The real values live in one vault, with its data centre and DR in India."};
 const p=document.getElementById('p');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const show=id=>{
